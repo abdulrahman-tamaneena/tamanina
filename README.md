@@ -38,7 +38,6 @@ https://github.com/abdulrahman-tamaneena/tamanina/releases/latest/download/versi
 | --- | --- | --- |
 | 3.2.1 | 24 | `Tamaneena-3.2.1-noads-effd6943.apk` (النسخة السابقة، بدون مُحدِّث) |
 | 3.3 | 25 | `tamanina-3.3.apk` (يضيف فحص التحديثات تلقائيًا ويدويًا) |
-| 3.4 | 26 | `tamanina-3.4.apk` (أيقونة جديدة: تكيفية + أحادية اللون + تقليدية بخمس كثافات) |
 
 ## ملاحظة التوقيع
 
